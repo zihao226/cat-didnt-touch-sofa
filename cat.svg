@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8ead6"/>
+      <stop offset="1" stop-color="#f0dcc0"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9a86f"/>
+      <stop offset="1" stop-color="#b3854f"/>
+    </linearGradient>
+    <linearGradient id="sofa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cd7153"/>
+      <stop offset="1" stop-color="#a85438"/>
+    </linearGradient>
+    <linearGradient id="cushion" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dd8f6b"/>
+      <stop offset="1" stop-color="#c06a48"/>
+    </linearGradient>
+    <linearGradient id="cat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7b654"/>
+      <stop offset="1" stop-color="#e08e2e"/>
+    </linearGradient>
+    <radialGradient id="rug" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8fb996"/>
+      <stop offset="1" stop-color="#6f9c78"/>
+    </radialGradient>
+  </defs>
+
+  <!-- wall and floor -->
+  <rect x="0" y="0" width="1024" height="780" fill="url(#wall)"/>
+  <rect x="0" y="780" width="1024" height="244" fill="url(#floor)"/>
+  <g stroke="#a67c4a" stroke-width="3" opacity="0.5">
+    <line x1="0" y1="830" x2="1024" y2="830"/>
+    <line x1="0" y1="895" x2="1024" y2="895"/>
+    <line x1="0" y1="960" x2="1024" y2="960"/>
+  </g>
+  <rect x="0" y="772" width="1024" height="10" fill="#e8d3b4"/>
+
+  <!-- framed picture on wall -->
+  <g>
+    <rect x="70" y="110" width="180" height="140" rx="8" fill="#8a5a3b"/>
+    <rect x="82" y="122" width="156" height="116" rx="4" fill="#bfe0ec"/>
+    <circle cx="200" cy="160" r="18" fill="#ffd76e"/>
+    <path d="M82 238 L140 190 L180 222 L210 196 L238 238 Z" fill="#7fae8a"/>
+  </g>
+
+  <!-- potted plant, far left -->
+  <g>
+    <path d="M60 780 L60 690 Q60 640 95 620 Q130 640 130 690 L130 780 Z" fill="#5d8a5a"/>
+    <path d="M95 620 Q70 560 55 520 M95 620 Q95 545 100 490 M95 620 Q125 560 145 525" stroke="#4a7a48" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M55 780 L135 780 L128 850 L62 850 Z" fill="#b85c4a"/>
+    <rect x="52" y="772" width="86" height="14" rx="6" fill="#9c4a38"/>
+  </g>
+
+  <!-- rug -->
+  <ellipse cx="560" cy="890" rx="430" ry="95" fill="url(#rug)"/>
+  <ellipse cx="560" cy="890" rx="380" ry="76" fill="none" stroke="#f2e6c9" stroke-width="5" opacity="0.7"/>
+
+  <!-- soft shadows -->
+  <ellipse cx="700" cy="872" rx="300" ry="34" fill="#000" opacity="0.12"/>
+  <ellipse cx="285" cy="918" rx="170" ry="26" fill="#000" opacity="0.14"/>
+
+  <!-- ======= SOFA ======= -->
+  <g>
+    <!-- legs -->
+    <rect x="470" y="742" width="26" height="52" rx="6" fill="#6b4423"/>
+    <rect x="920" y="742" width="26" height="52" rx="6" fill="#6b4423"/>
+    <!-- back -->
+    <rect x="430" y="330" width="560" height="250" rx="30" fill="url(#sofa)"/>
+    <!-- back cushions -->
+    <rect x="458" y="352" width="248" height="196" rx="22" fill="url(#cushion)"/>
+    <rect x="722" y="352" width="248" height="196" rx="22" fill="url(#cushion)"/>
+    <line x1="458" y1="450" x2="706" y2="450" stroke="#a85438" stroke-width="3" opacity="0.5"/>
+    <line x1="722" y1="450" x2="970" y2="450" stroke="#a85438" stroke-width="3" opacity="0.5"/>
+    <!-- seat base -->
+    <rect x="430" y="560" width="560" height="100" rx="18" fill="url(#sofa)"/>
+    <!-- seat cushions -->
+    <rect x="452" y="540" width="252" height="112" rx="18" fill="url(#cushion)"/>
+    <rect x="720" y="540" width="252" height="112" rx="18" fill="url(#cushion)"/>
+    <!-- armrests -->
+    <rect x="428" y="470" width="72" height="200" rx="26" fill="url(#sofa)"/>
+    <rect x="920" y="470" width="72" height="200" rx="26" fill="url(#sofa)"/>
+    <rect x="428" y="470" width="72" height="34" rx="16" fill="#d98a68" opacity="0.8"/>
+    <rect x="920" y="470" width="72" height="34" rx="16" fill="#d98a68" opacity="0.8"/>
+    <!-- seams -->
+    <line x1="452" y1="596" x2="704" y2="596" stroke="#a85438" stroke-width="3" opacity="0.45"/>
+    <line x1="720" y1="596" x2="972" y2="596" stroke="#a85438" stroke-width="3" opacity="0.45"/>
+  </g>
+
+  <!-- ======= THE EVIDENCE on the left seat cushion ======= -->
+  <g>
+    <!-- dent: something heavy (a cat) sat here -->
+    <ellipse cx="578" cy="606" rx="72" ry="24" fill="#8a4527" opacity="0.55"/>
+    <ellipse cx="578" cy="600" rx="58" ry="18" fill="#7a3a20" opacity="0.5"/>
+    <!-- claw scratches: pale torn threads -->
+    <g stroke="#fbe3c2" stroke-width="4.5" stroke-linecap="round" fill="none" opacity="0.95">
+      <path d="M505 566 L522 592 L514 614"/>
+      <path d="M528 560 L544 588 L536 612"/>
+      <path d="M550 562 L566 588 L558 610"/>
+      <path d="M640 566 L656 590 L648 606"/>
+      <path d="M662 560 L676 584"/>
+    </g>
+    <g stroke="#e8b98d" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.8">
+      <path d="M516 570 L530 594"/>
+      <path d="M556 568 L570 592"/>
+    </g>
+    <!-- a little puff of stuffing poking out of a scratch -->
+    <ellipse cx="524" cy="600" rx="12" ry="7" fill="#fdf6ea"/>
+    <ellipse cx="524" cy="598" rx="7" ry="4" fill="#ffffff"/>
+    <!-- loose cat hairs -->
+    <g stroke="#f6c453" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.95">
+      <path d="M600 630 Q625 618 648 628"/>
+      <path d="M500 632 Q520 640 540 632"/>
+      <path d="M660 622 Q680 612 700 620"/>
+    </g>
+    <g stroke="#fff3d6" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.9">
+      <path d="M560 640 Q580 632 600 640"/>
+    </g>
+  </g>
+
+  <!-- ======= CAT sitting beside the sofa ======= -->
+  <g>
+    <!-- tail curled around the body, visible on the right -->
+    <path d="M392 884 Q486 892 484 806 Q482 742 414 738" stroke="#e08e2e" stroke-width="38" fill="none" stroke-linecap="round"/>
+    <path d="M470 862 Q484 830 478 796" stroke="#c97a1e" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M482 780 Q478 756 452 744" stroke="#c97a1e" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <!-- body: sitting pear shape -->
+    <path d="M288 600 C210 620 178 720 176 800 C174 860 190 905 215 915 L360 915 C388 905 398 855 396 795 C394 715 368 622 330 602 C318 596 300 594 288 600 Z" fill="url(#cat)"/>
+    <!-- body stripes -->
+    <g stroke="#d18a24" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.75">
+      <path d="M196 720 Q240 700 285 706"/>
+      <path d="M188 790 Q240 772 292 778"/>
+      <path d="M200 852 Q250 836 300 842"/>
+    </g>
+    <!-- chest patch -->
+    <ellipse cx="285" cy="760" rx="52" ry="78" fill="#fbe6bd" opacity="0.9"/>
+    <!-- front legs / paws -->
+    <rect x="218" y="800" width="52" height="112" rx="24" fill="#f0a63e"/>
+    <rect x="282" y="800" width="52" height="112" rx="24" fill="#f0a63e"/>
+    <ellipse cx="244" cy="906" rx="28" ry="12" fill="#f7c06a"/>
+    <ellipse cx="308" cy="906" rx="28" ry="12" fill="#f7c06a"/>
+    <g stroke="#d18a24" stroke-width="3" stroke-linecap="round">
+      <line x1="236" y1="898" x2="236" y2="912"/>
+      <line x1="252" y1="898" x2="252" y2="912"/>
+      <line x1="300" y1="898" x2="300" y2="912"/>
+      <line x1="316" y1="898" x2="316" y2="912"/>
+    </g>
+    <!-- ears -->
+    <path d="M196 452 L178 372 L248 410 Z" fill="#e08e2e"/>
+    <path d="M205 438 L194 388 L236 414 Z" fill="#f2a0a0"/>
+    <path d="M352 452 L372 374 L302 410 Z" fill="#e08e2e"/>
+    <path d="M344 438 L356 388 L314 414 Z" fill="#f2a0a0"/>
+    <!-- head -->
+    <circle cx="275" cy="500" r="98" fill="url(#cat)"/>
+    <!-- forehead stripes -->
+    <g stroke="#d18a24" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.8">
+      <path d="M250 420 L244 448"/>
+      <path d="M275 412 L275 442"/>
+      <path d="M300 420 L306 448"/>
+    </g>
+    <!-- innocent big eyes, looking up -->
+    <circle cx="232" cy="498" r="27" fill="#ffffff"/>
+    <circle cx="318" cy="498" r="27" fill="#ffffff"/>
+    <circle cx="236" cy="490" r="13" fill="#2e2a26"/>
+    <circle cx="322" cy="490" r="13" fill="#2e2a26"/>
+    <circle cx="240" cy="485" r="4.5" fill="#ffffff"/>
+    <circle cx="326" cy="485" r="4.5" fill="#ffffff"/>
+    <!-- raised innocent eyebrows -->
+    <path d="M204 458 Q232 444 260 456" stroke="#d18a24" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M290 456 Q318 444 346 458" stroke="#d18a24" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <!-- blush -->
+    <ellipse cx="200" cy="556" rx="16" ry="9" fill="#f2a0a0" opacity="0.55"/>
+    <ellipse cx="350" cy="556" rx="16" ry="9" fill="#f2a0a0" opacity="0.55"/>
+    <!-- nose and mouth -->
+    <path d="M262 548 L288 548 L275 562 Z" fill="#e87a7a"/>
+    <path d="M275 562 Q275 576 258 576 Q246 576 246 566 M275 562 Q275 576 292 576 Q304 576 304 566" stroke="#8a5a3b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <!-- whiskers -->
+    <g stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.9">
+      <line x1="196" y1="540" x2="138" y2="528"/>
+      <line x1="198" y1="556" x2="142" y2="558"/>
+      <line x1="200" y1="570" x2="148" y2="586"/>
+      <line x1="354" y1="540" x2="412" y2="528"/>
+      <line x1="352" y1="556" x2="408" y2="558"/>
+      <line x1="350" y1="570" x2="402" y2="586"/>
+    </g>
+  </g>
+
+  <!-- yarn ball near the cat's paw -->
+  <g>
+    <circle cx="130" cy="890" r="30" fill="#c94f4f"/>
+    <path d="M104 872 Q130 856 156 872 M102 890 Q130 876 158 890 M106 908 Q130 894 154 908" stroke="#a83a3a" stroke-width="4" fill="none"/>
+    <path d="M158 884 Q190 872 200 850" stroke="#c94f4f" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- a few stray hairs drifting in the air -->
+  <g stroke="#f6c453" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.8">
+    <path d="M420 500 Q440 490 458 498"/>
+    <path d="M430 640 Q448 632 464 640"/>
+  </g>
+</svg>
